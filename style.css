@@ -1,0 +1,130 @@
+/* Updated styling with cleaner colors and rounded elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    color: #222;
+    background-color: #e6e6e6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    min-height: 100vh;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header {
+    background: #1a1a1a;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+nav li {
+    cursor: pointer;
+    padding: 0.5rem 1.2rem;
+    background: #444;
+    border-radius: 5px;
+    color: #fff;
+    transition: background 0.3s;
+}
+
+nav li:hover {
+    background: #666;
+}
+
+nav li.active {
+    background: #4CAF50;
+}
+
+.page {
+    display: none;
+    padding: 1.5rem;
+}
+
+.page.active {
+    display: block;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 0.5rem;
+}
+
+.intro {
+    background: #f5fdf5;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.photo-upload-label {
+    display: inline-block;
+    cursor: pointer;
+    position: relative;
+}
+
+.photo-upload-label img,
+.photo-upload-label .upload-placeholder {
+    display: block;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4CAF50;
+}
+
+.upload-placeholder {
+    background: #4CAF50;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.skill-item {
+    background: #4CAF50;
+    color: #fff;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    border-radius: 0 0 8px 8px;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .page {
+        padding: 1rem;
+    }
+}

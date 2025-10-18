@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Portfolio</h1>
+            <nav>
+                <ul>
+                    <li class="active" onclick="showPage('home', event)">Home</li>
+                    <li onclick="showPage('academics', event)">Academics</li>
+                    <li onclick="showPage('skills', event)">Skills</li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="intro">
+                <label class="photo-upload-label">
+                    <div id="profilePhotoContainer" class="upload-placeholder">
+                        <img id="defaultProfile" src="photo.jpg" alt="My Profile Photo" class="profile-photo">
+                    </div>
+                    <input type="file" id="photoInput" accept="image/*" onchange="handlePhotoUpload(event)" style="display:none;">
+                </label>
+                <h2 style="margin-top: 1rem;">Welcome!</h2>
+                <p>
+                    Hi, I'm Shital, Computer Science Engineering student at Pimpri Chinchwad University, graduating in 2027. <br>
+                    Passionate about Web Development, Graphic Design and solving problems with technology. <br>
+                    Always curious to learn new skills and build creative projects.
+                </p>
+            </div>
+
+            <div class="section">
+                <h3>About Me</h3>
+                <p>I'm dedicated to continuous learning and creating innovative solutions. I enjoy combining technical skills with creative thinking to solve real-world problems.</p>
+            </div>
+
+            <div class="section">
+                <h3>Contact Information</h3>
+                <p><b>Email:</b> kumarishital404@gmail.com</p>
+                <p><b>Mobile:</b> 7277586491</p>
+                <p><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/shital-k-aa6b2b320">Go to LinkedIn</a></p>
+                <p><b>Instagram:</b> <a href="https://www.instagram.com">Go to Instagram</a></p>
+            </div>
+        </div>
+
+        <!-- Academics Page -->
+        <div id="academics" class="page">
+            <h2>Academics</h2>
+            <div class="education-item">
+                <h3>Bachelor of Science in Computer Science</h3>
+                <p>Pimpri Chinchwad University (2023-2027)</p>
+            </div>
+            <div class="education-item">
+                <h3>High School</h3>
+                <p>St. Karen's Secondary School (2020-2023)</p>
+            </div>
+            <div class="education-item">
+                <h3>Certifications</h3>
+                <p><strong>Online Learning (COURSERA):</strong></p>
+                <p>Full-stack Development with Django: Managing Migrations</p>
+                <p>Django Web Framework</p>
+                <p>Blockchain</p>
+                <p>Agile with Atlassian Jira</p>
+                <p>Software Engineering</p>
+            </div>
+        </div>
+
+        <!-- Skills Page -->
+        <div id="skills" class="page">
+            <h2>Skills</h2>
+            <div class="skill-category">
+                <div class="skill-list">
+                    <div class="skill-item">Python</div>
+                    <div class="skill-item">Java</div>
+                    <div class="skill-item">C++</div>
+                    <div class="skill-item">C</div>
+                    <div class="skill-item">HTML/CSS</div>
+                    <div class="skill-item">DBMS</div>
+                    <div class="skill-item">Graphic Design (Canva, Photoshop)</div>
+                    <div class="skill-item">Creativity</div>
+                    <div class="skill-item">Time Management</div>
+                    <div class="skill-item">Communication</div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
